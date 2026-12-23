@@ -1,3 +1,7 @@
+## Bio
+
+* Praetor for Camp Jupiter
+* Likely Evil aligned 
 ## Notes
 
 ### Session 1:
