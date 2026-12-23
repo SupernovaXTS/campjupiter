@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/NPCs/Zander.md",
+                "file": "Session Notes/Session 1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Zander"
+              "title": "Session 1"
             }
           }
         ],
@@ -212,10 +212,10 @@
   },
   "active": "478856f478795575",
   "lastOpenFiles": [
+    "Characters/NPCs/Zander.md",
     "Session Notes/Session 1.md",
     "Main.md",
     "Characters/NPCs/Lupa.md",
-    "Characters/NPCs/Zander.md",
     "Characters/Party/Alexander Cook.md",
     "Characters/Party/Husk Illuminux.md",
     "Characters/NPCs",
