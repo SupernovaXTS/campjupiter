@@ -11,13 +11,38 @@
             "id": "f4411997d51c69a1",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Characters/NPCs/Zander.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Zander"
+            }
+          },
+          {
+            "id": "478856f478795575",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session Notes/Session 1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Session 1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -178,11 +203,30 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
+      "omnisearch:Omnisearch": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "7eabec067f387f0f",
+  "active": "478856f478795575",
   "lastOpenFiles": [
+    "Main.md",
+    "Session Notes/Session 1.md",
+    "Characters/NPCs/Lupa.md",
+    "Characters/NPCs/Zander.md",
+    "Characters/Party/Alexander Cook.md",
+    "Characters/Party/Husk Illuminux.md",
+    "Characters/NPCs",
+    "Characters/Party/Lulu Marcelli.md",
+    "Characters/Party/Wix Wilderwine.md",
+    "Characters/Party/Redstone Bolton.md",
+    "Untitled",
+    "Events",
+    "Session Notes",
+    "Characters/Party",
+    "Characters",
     "Welcome.md"
   ]
 }
